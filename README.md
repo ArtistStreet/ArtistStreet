@@ -22,6 +22,10 @@ Here are some ideas to get you started:
   <img width="2048" height="1365" alt="File - 2026-06-21T13:16:36" src="https://github.com/user-attachments/assets/236f7dac-37f5-4f6c-a171-6c972175832f" />
   <br/>
   <br/>
+  <img width="1198" height="777" alt="cs2_off_1797022432_4050039845423281567_52966740959" src="https://github.com/user-attachments/assets/de383a46-d102-4ce3-a81e-a1fb5f1fc8dd" />
+  <p style="margin: 0; line-height: 1.2;"> 𝖌𝖌! 𝖇𝖊𝖙𝖙𝖊𝖗 𝖓𝖊𝖝𝖙 𝖙𝖎𝖒𝖊. </p>
+
+  <br/>
   <br/>
   <br/>
   <br/>
